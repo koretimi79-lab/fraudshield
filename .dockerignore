@@ -1,0 +1,9 @@
+.git
+.venv
+data/creditcard.csv
+mlflow.db
+mlruns
+mlartifacts
+notebooks
+reports
+**/__pycache__

@@ -1,0 +1,13 @@
+# Runs the API and the dashboard
+fastapi==0.170.3
+numpy==2.6.0
+pandas==3.1.2
+plotly==7.3.0
+pyarrow==26.0.1
+pydantic==2.14.4
+requests==2.34.2
+scikit-learn==1.10.0
+shap==0.54.1
+streamlit==1.69.0
+uvicorn==0.58.0
+xgboost==3.5.0

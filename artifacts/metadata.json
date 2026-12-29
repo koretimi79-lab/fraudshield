@@ -1,0 +1,61 @@
+{
+  "run": "xgb_slow",
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount",
+    "Hour"
+  ],
+  "review_threshold": 0.05,
+  "block_threshold": 0.51,
+  "review_fee": 5.0,
+  "validation": {
+    "pr_auc": 0.8642,
+    "at_review": {
+      "threshold": 0.05,
+      "caught": 49,
+      "missed": 7,
+      "false_alarms": 37,
+      "precision": 0.5697674418604651,
+      "recall": 0.875,
+      "cost": 346.55,
+      "saved": 8051.15
+    },
+    "at_block": {
+      "threshold": 0.51,
+      "caught": 44,
+      "missed": 12,
+      "false_alarms": 2,
+      "precision": 0.9565217391304348,
+      "recall": 0.7857142857142857,
+      "cost": 413.56,
+      "saved": 7984.14
+    }
+  }
+}

@@ -1,0 +1,10 @@
+data/creditcard.csv
+data/creditcard.csv.part
+mlflow.db
+mlruns/
+mlartifacts/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/

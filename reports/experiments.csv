@@ -1,0 +1,13 @@
+run,val_pr_auc,val_lowest_cost
+xgb_slow,0.8642,346.55
+xgb_unweighted,0.8612,185.3
+xgb_deep,0.8586,418.56
+xgb_weight_sqrt,0.8566,342.55
+xgb_subsampled,0.8545,319.77
+logreg_smote,0.846,431.55
+logreg_balanced,0.8433,461.55
+xgb_shallow,0.8373,466.79
+xgb_weight_full,0.835,428.56
+xgb_smote_50_50,0.8334,409.54
+xgb_smote_10pct,0.8265,409.56
+logreg,0.7822,481.81

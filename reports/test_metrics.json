@@ -1,0 +1,31 @@
+{
+  "run": "xgb_slow",
+  "transactions": 42722,
+  "frauds": 52,
+  "fraud_dollars": 6168.88,
+  "pr_auc": 0.7652,
+  "pr_auc_95_interval": [
+    0.649,
+    0.8727
+  ],
+  "at_review": {
+    "threshold": 0.05,
+    "caught": 39,
+    "missed": 13,
+    "false_alarms": 36,
+    "precision": 0.52,
+    "recall": 0.75,
+    "cost": 2552.4,
+    "saved": 3616.48
+  },
+  "at_block": {
+    "threshold": 0.51,
+    "caught": 39,
+    "missed": 13,
+    "false_alarms": 7,
+    "precision": 0.8478260869565217,
+    "recall": 0.75,
+    "cost": 2407.4,
+    "saved": 3761.48
+  }
+}

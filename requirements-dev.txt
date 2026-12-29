@@ -1,0 +1,9 @@
+# Adds training, the notebook and tests
+-r requirements.txt
+httpx==0.29.0
+imbalanced-learn==0.14.2
+jupyterlab==4.7.0
+matplotlib==3.11.2
+mlflow==3.19.0
+pytest==9.2.0
+ruff==0.17.8
